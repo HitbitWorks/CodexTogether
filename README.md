@@ -2,7 +2,7 @@
 
 一款轻量的 Mac 菜单栏助手。在菜单栏查看 Codex 的任务进度和剩余额度。任务完成时可收到弹窗或系统通知。
 
-**[下载 macOS 试用版](https://github.com/AntonChen2025/CodexTogether/releases/latest)** · Apple 芯片（M1 及后续 M 系列） · macOS 14 及以上
+**[下载 macOS 试用版](https://github.com/HitbitWorks/CodexTogether/releases/latest)** · Apple 芯片（M1 及后续 M 系列） · macOS 14 及以上
 
 ## 安装与使用
 
@@ -23,3 +23,5 @@
 此版本采用本地签名，未经 Apple 公证。若系统无法验证开发者，请先核实文件来源和完整性，参阅 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。如系统提示恶意软件，请停止安装。
 
 本仓库仅提供安装包和使用说明。独立开发，与 OpenAI 无隶属关系。
+
+作者 **Anton** · 公司 **[Hitbit](https://github.com/HitbitWorks)**
